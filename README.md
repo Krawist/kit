@@ -1,6 +1,6 @@
 # Kit
 
-Shared build and code of my Android apps (Cauri, Eifi, Griot). Group: `io.github.krawist`.
+Shared build and code of my Android apps (Cauri, Eifi, Griot, Tiop). Group: `io.github.krawist`.
 
 ## Content
 
